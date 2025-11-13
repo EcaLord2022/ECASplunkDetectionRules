@@ -1,0 +1,3 @@
+// 3.) Risky Errors Windows Events (Windows Event Logs No TA)(Create Alert)
+sourcetype=WinEventLog Type=ERROR OR severity=high 
+| stats count BY Type severity ComputerName User
